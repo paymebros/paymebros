@@ -1,0 +1,12 @@
+{
+  "name": "paymebros",
+  "version": "1.0.0",
+  "description": "Zero-awkwardness bill splitting for Gen-Z in Pakistan",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["bill-splitter", "raast", "easypaisa", "pakistan"],
+  "author": "",
+  "license": "ISC"
+}
